@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Optimus-Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f450cb15c2e026481c8aa32d4343081a515b9747")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+342a234ca076b2d03c5fcc3f63c06e7c91e0599d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Optimus-Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Optimus-Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
